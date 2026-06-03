@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroForte: Futuro Sustentável</title>
+    <style>
+        /* Reset de Estilos */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho e Navegação */
+        header {
+            background-color: #1b4332;
+            color: white;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #52b788;
+        }
+
+        /* Seção Hero (Banner Principal) */
+        .hero {
+            background: linear-gradient(rgba(27, 67, 50, 0.8), rgba(45, 106, 79, 0.8)), url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=2070') no-repeat center center/cover;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 1rem;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            background-color: #52b788;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #40916c;
+        }
+
+        /* Seção Sobre */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .about {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .about h3 {
+            font-size: 2rem;
+            color: #1b4332;
+            margin-bottom: 1rem;
+        }
+
+        .about p {
+            font-size: 1.1rem;
+            color: #555;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Seção de Soluções */
+        .solucoes-titulo {
+            text-align: center;
+            font-size: 2rem;
+            color: #1b4332;
+            margin-bottom: 2rem;
+        }
+
+        .grid-solucoes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card-content h4 {
+            color: #2d6a4f;
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .card-content p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #1b4332;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+            font-size: 0.9rem;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .hero h2 { font-size: 2rem; }
+            header { flex-direction: column; gap: 1rem; }
+            nav a { margin: 0 0.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌱 AgroForte</h1>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Conceito</a>
+            <a href="#solucoes">Soluções</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <h2>Futuro Sustentável</h2>
+        <p>Produzir em larga escala sem agredir o meio ambiente é o maior desafio e a maior oportunidade do nosso século.</p>
+        <a href="#solucoes" class="btn">Conheça as Soluções</a>
+    </section>
+
+    <main class="container">
+        
+        <section id="sobre" class="about">
+            <h3>Produzir Sem Agredir</h3>
+            <p>O Agro Forte do futuro não esgota os recursos naturais; ele os renova. Através da união entre tecnologia de ponta e respeito aos ciclos da natureza, é possível garantir a segurança alimentar global preservando a biodiversidade, a saúde do solo e as fontes de água.</p>
+        </section>
+
+        <hr style="border: 0; height: 1px; background: #e0e0e0; margin-bottom: 4rem;">
+
+        <section id="solucoes">
+            <h3 class="solucoes-titulo">Caminhos para a Sustentabilidade</h3>
+            
+            <div class="grid-solucoes">
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h4>🚜 Agricultura de Precisão</h4>
+                        <p>Uso de sensores, drones e IA para mapear o solo e aplicar água, fertilizantes e defensivos apenas onde é estritamente necessário. Evita o desperdício e reduz drasticamente a contaminação ambiental.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-content">
+                        <h4>🔄 Integração Lavoura-Pecuária-Floresta (ILPF)</h4>
+                        <p>Estratégia que integra diferentes sistemas produtivos em uma mesma área. Otimiza o uso da terra, melhora a fertilidade do solo pelo ciclo de nutrientes e neutraliza emissões de carbono através das árvores.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-content">
+                        <h4>🦠 Defensivos Biológicos</h4>
+                        <p>Substituição gradativa de agroquímicos pesados por bioinsumos e controle biológico (uso de microrganismos e insetos benéficos). Combate pragas sem agredir a fauna local ou os polinizadores.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-content">
+                        <h4>💧 Irrigação Inteligente</h4>
+                        <p>Sistemas como o gotejamento subterrâneo guiados por dados meteorológicos e umidade do solo em tempo real. Garante que a planta receba a quantidade exata de água, combatendo a escassez hídrica.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-content">
+                        <h4>🌱 Plantio Direto</h4>
+                        <p>Cultivo sobre a palhada da colheita anterior, sem revirar o solo. Essa técnica evita a erosão, mantém a umidade da terra, sequestra carbono da atmosfera e enriquece a matéria orgânica.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-content">
+                        <h4>☀️ Energia Renovável no Campo</h4>
+                        <p>Instalação de painéis solares e usinas de biomassa/biodigestores nas propriedades rurais. Transforma resíduos agrícolas em energia limpa, tornando as fazendas autossuficientes e sustentáveis.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AgroForte - Cultivando a tecnologia de hoje para alimentar o amanhã de forma consciente.</p>
+    </footer>
+
+</body>
+</html>
